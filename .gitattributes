@@ -1,0 +1,6 @@
+checkpoints/**/*.pt filter=lfs diff=lfs merge=lfs -text
+checkpoints/**/*.safetensors filter=lfs diff=lfs merge=lfs -text
+data/**/*.json filter=lfs diff=lfs merge=lfs -text
+data/**/*.jsonl filter=lfs diff=lfs merge=lfs -text
+data/manifest.json -filter -diff -merge text
+Gated_Residual_Discrepancy_for_Efficient_Bi-Encoder_Factuality_Verification.pdf filter=lfs diff=lfs merge=lfs -text

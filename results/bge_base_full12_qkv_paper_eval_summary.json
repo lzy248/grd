@@ -1,0 +1,98 @@
+{
+  "task": "Y(evidence, claim) = 1 iff evidence entails claim",
+  "checkpoint": "grd-bge-base-full12-qkv",
+  "selected_step": 400000,
+  "threshold": 0.5,
+  "datasets": {
+    "FEVER-NLI": {
+      "count": 12656,
+      "threshold": 0.5,
+      "accuracy": 0.8727085967130215,
+      "macro_f1": 0.872585736796577,
+      "support_f1": 0.8765422637750019,
+      "support_recall": 0.8945721883309871,
+      "non_support_recall": 0.8503911863324285,
+      "false_support_rate": 0.14960881366757145
+    },
+    "SNLI": {
+      "count": 6605,
+      "threshold": 0.5,
+      "accuracy": 0.9255109765329296,
+      "macro_f1": 0.9254499349213072,
+      "support_f1": 0.9233167082294265,
+      "support_recall": 0.8794536817102138,
+      "non_support_recall": 0.9734321902996602,
+      "false_support_rate": 0.026567809700339822
+    },
+    "MNLI": {
+      "count": 6692,
+      "threshold": 0.5,
+      "accuracy": 0.8493723849372385,
+      "macro_f1": 0.8487710061567393,
+      "support_f1": 0.8392344497607656,
+      "support_recall": 0.7562517964932451,
+      "non_support_recall": 0.9502023031434796,
+      "false_support_rate": 0.049797696856520385
+    },
+    "Wiki-EN": {
+      "count": 5000,
+      "threshold": 0.5,
+      "accuracy": 0.981,
+      "macro_f1": 0.9805518516500157,
+      "support_f1": 0.9835040805695433,
+      "support_recall": 0.9806094182825484,
+      "non_support_recall": 0.9815340909090909,
+      "false_support_rate": 0.018465909090909092
+    },
+    "WikiBio-Simple": {
+      "count": 2198,
+      "threshold": 0.5,
+      "accuracy": 0.8207461328480437,
+      "macro_f1": 0.8189981582377269,
+      "support_f1": 0.8367854183927091,
+      "support_recall": 0.753731343283582,
+      "non_support_recall": 0.9254079254079254,
+      "false_support_rate": 0.07459207459207459
+    },
+    "WikiBio-Hard": {
+      "count": 9787,
+      "threshold": 0.5,
+      "accuracy": 0.7192193726371717,
+      "macro_f1": 0.6705101365754693,
+      "support_f1": 0.5438247011952191,
+      "support_recall": 0.49292807703882036,
+      "non_support_recall": 0.8355507425742574,
+      "false_support_rate": 0.16444925742574257
+    },
+    "WebNLG": {
+      "count": 57807,
+      "threshold": 0.5,
+      "accuracy": 0.7536111543584687,
+      "macro_f1": 0.6892372614456179,
+      "support_f1": 0.5477982030034606,
+      "support_recall": 0.4786927089113306,
+      "non_support_recall": 0.8781450295337438,
+      "false_support_rate": 0.12185497046625612
+    },
+    "Climate-FEVER": {
+      "count": 1381,
+      "threshold": 0.5,
+      "accuracy": 0.555394641564084,
+      "macro_f1": 0.46752530707593376,
+      "support_f1": 0.25121951219512195,
+      "support_recall": 0.15749235474006115,
+      "non_support_recall": 0.9133425034387895,
+      "false_support_rate": 0.08665749656121045
+    },
+    "SciFact": {
+      "count": 693,
+      "threshold": 0.5,
+      "accuracy": 0.5122655122655123,
+      "macro_f1": 0.5110182370820668,
+      "support_f1": 0.48632218844984804,
+      "support_recall": 0.3508771929824561,
+      "non_support_recall": 0.8227848101265823,
+      "false_support_rate": 0.17721518987341772
+    }
+  }
+}

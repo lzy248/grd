@@ -1,0 +1,36 @@
+{
+  "task": "Y(evidence, claim) = 1 iff evidence entails claim",
+  "metric": "binary_macro_f1_percent",
+  "threshold": 0.5,
+  "dataset_order": [
+    "FEVER-NLI",
+    "SNLI",
+    "MNLI",
+    "Wiki-EN",
+    "WikiBio-Simple",
+    "WikiBio-Hard",
+    "WebNLG",
+    "Climate-FEVER",
+    "SciFact"
+  ],
+  "systems": {
+    "grd-bge-large-paper": {
+      "model_id": "BAAI/bge-large-en-v1.5",
+      "selected_step": 556848,
+      "macro_f1": [87.417, 96.168, 90.428, 98.154, 81.586, 70.853, 72.048, 64.544, 58.687],
+      "mean": 79.987
+    },
+    "grd-bge-base-full12-qkv": {
+      "model_id": "BAAI/bge-base-en-v1.5",
+      "selected_step": 606632,
+      "macro_f1": [86.485, 93.519, 85.563, 98.052, 81.127, 71.179, 75.353, 57.041, 59.328],
+      "mean": 78.627
+    },
+    "grd-minilm-l6-full6-qkv": {
+      "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+      "selected_step": 606632,
+      "macro_f1": [84.973, 92.687, 82.855, 96.959, 80.981, 70.163, 71.630, 57.710, 55.930],
+      "mean": 77.099
+    }
+  }
+}

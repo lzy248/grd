@@ -1,0 +1,11 @@
+{
+  "FEVER-NLI": {"adapter": "pairs", "path": "nli_combined/fever_nli/dev_pair.json"},
+  "SNLI": {"adapter": "pairs", "path": "nli_combined/snli/test_pair.json"},
+  "MNLI": {"adapter": "pairs", "path": "nli_combined/mnli/dev_pair.json"},
+  "Wiki-EN": {"adapter": "pairs", "path": "wiki_en_sentence/preprocessed/test_data_pair_5000.json"},
+  "WikiBio-Simple": {"adapter": "wikibio", "path": "wiki_bio_hallu/wiki_bio_simple.json"},
+  "WikiBio-Hard": {"adapter": "wikibio_split", "chunk_size": 200, "separators": [". ", "\n", "; ", "! ", "? "], "path": "wiki_bio_hallu/wiki_bio_hard.json"},
+  "WebNLG": {"adapter": "webnlg", "path": "webnlg/webnlg3drop_val.jsonl"},
+  "Climate-FEVER": {"adapter": "climate_split", "chunk_size": 400, "path": "climate_fever/claims.json"},
+  "SciFact": {"adapter": "scifact_split", "chunk_size": 400, "path": "scifact/claims.json"}
+}

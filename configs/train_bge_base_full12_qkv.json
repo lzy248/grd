@@ -1,0 +1,23 @@
+{
+  "model_id": "BAAI/bge-base-en-v1.5",
+  "revision": null,
+  "hidden_size": 768,
+  "num_attention_heads": 8,
+  "num_slots": 8,
+  "grd_hidden_size": 512,
+  "dropout": 0.1,
+  "classifier_depth": 1,
+  "max_length": 512,
+  "threshold": 0.5,
+  "stage_1": {
+    "epochs": 4,
+    "learning_rate": 5e-5
+  },
+  "stage_2": {
+    "epochs": 4,
+    "learning_rate": 2e-5,
+    "lora_rank": 8,
+    "lora_layers": 12,
+    "lora_targets": ["query", "key", "value"]
+  }
+}

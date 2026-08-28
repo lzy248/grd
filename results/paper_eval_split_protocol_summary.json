@@ -1,0 +1,38 @@
+{
+  "task": "Y(evidence, claim) = 1 iff evidence entails claim",
+  "checkpoint": "grd-bge-large-paper",
+  "selected_step": 556848,
+  "threshold": 0.5,
+  "datasets": {
+    "WikiBio-Hard": {
+      "count": 9787,
+      "threshold": 0.5,
+      "accuracy": 0.7018493920506794,
+      "macro_f1": 0.6877313875067126,
+      "support_f1": 0.6213340254347262,
+      "support_recall": 0.7204333433644298,
+      "non_support_recall": 0.6922957920792079,
+      "false_support_rate": 0.30770420792079206
+    },
+    "Climate-FEVER": {
+      "count": 1381,
+      "threshold": 0.5,
+      "accuracy": 0.6538740043446778,
+      "macro_f1": 0.6454394475859817,
+      "support_f1": 0.5907534246575342,
+      "support_recall": 0.5275229357798165,
+      "non_support_recall": 0.7675378266850069,
+      "false_support_rate": 0.2324621733149931
+    },
+    "SciFact": {
+      "count": 693,
+      "threshold": 0.5,
+      "accuracy": 0.6233766233766234,
+      "macro_f1": 0.5868715638868649,
+      "support_f1": 0.7096774193548387,
+      "support_recall": 0.6995614035087719,
+      "non_support_recall": 0.4767932489451477,
+      "false_support_rate": 0.5232067510548524
+    }
+  }
+}

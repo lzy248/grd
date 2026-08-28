@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.venv/
+results/*
+!results/README.md
+!results/*_summary.json

@@ -1,0 +1,33 @@
+{
+  "format_version": 1,
+  "checkpoint_name": "grd-bge-base-full12-qkv",
+  "selected_step": 606632,
+  "selection": "final step after four Stage-2 epochs on the locked five-source corpus",
+  "files": [
+    {
+      "path": "config.json",
+      "bytes": 569,
+      "sha256": "d9e53dfaa5c9ea76db2c5c2c850f73435bd5e763ca9b6a7c21879649ae4df310"
+    },
+    {
+      "path": "adapter/adapter_config.json",
+      "bytes": 907,
+      "sha256": "ba98570b95c8906d252356ecc7bf047d6cdd6fb330cff7f6f4d7f6ee495f6fd5"
+    },
+    {
+      "path": "adapter/adapter_model.safetensors",
+      "bytes": 1779104,
+      "sha256": "4de1c108212ecb8ea3b42b37f02afb328eef082a6164e73100e5a26a810925ef"
+    },
+    {
+      "path": "pma.pt",
+      "bytes": 9491442,
+      "sha256": "b08fd861aa489ab6461f3cc82b91b2332d9b0c26c2ff87d48d03a3f80f4e76fe"
+    },
+    {
+      "path": "grd.pt",
+      "bytes": 7356866,
+      "sha256": "4896100e2c91bea159825c18b0292639ce178792892087d346e461a1f828612d"
+    }
+  ]
+}

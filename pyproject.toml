@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grd-verifier"
+version = "0.1.0"
+description = "Gated Residual Discrepancy factual verification"
+requires-python = ">=3.10"
+dependencies = [
+  "langchain-text-splitters>=0.2",
+  "numpy>=1.24",
+  "peft>=0.14",
+  "safetensors>=0.4",
+  "scikit-learn>=1.3",
+  "stanza>=1.8",
+  "torch>=2.1",
+  "tqdm>=4.66",
+  "transformers>=4.41",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

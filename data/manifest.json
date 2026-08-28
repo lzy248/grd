@@ -1,0 +1,160 @@
+{
+  "format_version": 1,
+  "task": "Y(evidence, claim) = 1 iff evidence entails claim",
+  "storage": "Git LFS",
+  "files": [
+    {
+      "path": "climate_fever/claims.json",
+      "roles": [
+        "evaluation:Climate-FEVER"
+      ],
+      "records": 1381,
+      "bytes": 4653079,
+      "sha256": "d43de784c6ea1b99ffd98cecb244d704d7ad4418f7e34417283bb277a2f0e277"
+    },
+    {
+      "path": "nli_combined/fever_nli/dev_pair.json",
+      "roles": [
+        "evaluation:FEVER-NLI"
+      ],
+      "records": 12656,
+      "bytes": 5511315,
+      "sha256": "2bf024e43ff6dffad4e948d0e6842cd5f6b2d752c09f55a076700f790c11a561"
+    },
+    {
+      "path": "nli_combined/fever_nli/train_pair.json",
+      "roles": [
+        "train"
+      ],
+      "records": 208346,
+      "bytes": 80051861,
+      "sha256": "aaa79e3aebc983431fce85ccded1c83960d04467ea8cac7ccfb30a7423ae5165"
+    },
+    {
+      "path": "nli_combined/mnli/dev_pair.json",
+      "roles": [
+        "evaluation:MNLI"
+      ],
+      "records": 6692,
+      "bytes": 1194323,
+      "sha256": "11e60e7619e59f5c62a50c8dea29dd69e75df8bd6919e7066fae1756523b1561"
+    },
+    {
+      "path": "nli_combined/mnli/train_pair.json",
+      "roles": [
+        "train"
+      ],
+      "records": 392702,
+      "bytes": 71904697,
+      "sha256": "3b6f72db5ae27a5939f9de8b8c4d92045e6280e403bf5248f2df2439e874b7ad"
+    },
+    {
+      "path": "nli_combined/mnli/val_pair.json",
+      "roles": [
+        "validation"
+      ],
+      "records": 9815,
+      "bytes": 1766034,
+      "sha256": "4d7b6df0f92adf3cab6b61fa192f5a367b732d80d08cfcb62585d0a424a80607"
+    },
+    {
+      "path": "nli_combined/snli/test_pair.json",
+      "roles": [
+        "evaluation:SNLI"
+      ],
+      "records": 6605,
+      "bytes": 796378,
+      "sha256": "f707158ac3b9a5a5390dee8bee33e6c56a8fbcf2b438811737aa49eccdc72d25"
+    },
+    {
+      "path": "nli_combined/snli/train_pair.json",
+      "roles": [
+        "train"
+      ],
+      "records": 549367,
+      "bytes": 64145597,
+      "sha256": "eaf6144be617b960c7b651c39e526acb1b66b446e11f4626dda7f643b6232d6f"
+    },
+    {
+      "path": "nli_combined/snli/val_pair.json",
+      "roles": [
+        "validation"
+      ],
+      "records": 9842,
+      "bytes": 1212180,
+      "sha256": "bed510b5b6f68c29c0e15cf015a3c7203432abafb4576faf586ec124cb08eaf2"
+    },
+    {
+      "path": "nli_combined/wanli/train_pair.json",
+      "roles": [
+        "train"
+      ],
+      "records": 102885,
+      "bytes": 16515301,
+      "sha256": "65b7dd5bc1672e3db261f15596c3e55f918d18619e5eadc7f0f658dc15772ff7"
+    },
+    {
+      "path": "scifact/claims.json",
+      "roles": [
+        "evaluation:SciFact"
+      ],
+      "records": 693,
+      "bytes": 1437032,
+      "sha256": "b0fa38eb5dac9cdbad28bbd70bdafd41a78625604a4d8e8f956e8d3ca86ab840"
+    },
+    {
+      "path": "webnlg/webnlg3drop_val.jsonl",
+      "roles": [
+        "evaluation:WebNLG"
+      ],
+      "records": 57807,
+      "bytes": 15936878,
+      "sha256": "06445cba8f594212fbf39793d8d0fa93ce9d6ccf724ddcc4612cedc2cfa89c39"
+    },
+    {
+      "path": "wiki_bio_hallu/wiki_bio_hard.json",
+      "roles": [
+        "evaluation:WikiBio-Hard"
+      ],
+      "records": 238,
+      "bytes": 2943954,
+      "sha256": "b3d5f323d6429f7a5ae0746568bc2538d51aef22869cdc027c68b9563772ad50"
+    },
+    {
+      "path": "wiki_bio_hallu/wiki_bio_simple.json",
+      "roles": [
+        "evaluation:WikiBio-Simple"
+      ],
+      "records": 238,
+      "bytes": 1675973,
+      "sha256": "a4ecae02121afe00c7ffd5a6bea861f00b8a1fed6ddbbeaa30d3b9006da8b672"
+    },
+    {
+      "path": "wiki_en_sentence/preprocessed/test_data_pair_5000.json",
+      "roles": [
+        "evaluation:Wiki-EN"
+      ],
+      "records": 5000,
+      "bytes": 1041590,
+      "sha256": "fdcf132c3604d6138d42433640b7d12ad49c40fe4b7d227d6aacdcae2450d294"
+    },
+    {
+      "path": "wiki_en_sentence/preprocessed/train_data_pairs.json",
+      "roles": [
+        "train"
+      ],
+      "records": 3599742,
+      "bytes": 617118647,
+      "sha256": "7907de228c763925a7aa62bc698ab594fe24d40afafec5ca62522079a0c8795b"
+    },
+    {
+      "path": "wiki_en_sentence/preprocessed/val_data_pair.json",
+      "roles": [
+        "validation"
+      ],
+      "records": 50000,
+      "bytes": 10384193,
+      "sha256": "b55be5cddb87f4449b686919f8da8cb690f24e6eed25a883fdec36609815e041"
+    }
+  ]
+}

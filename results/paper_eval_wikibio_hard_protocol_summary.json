@@ -1,0 +1,18 @@
+{
+  "task": "Y(evidence, claim) = 1 iff evidence entails claim",
+  "checkpoint": "grd-bge-large-paper",
+  "selected_step": 556848,
+  "threshold": 0.5,
+  "datasets": {
+    "WikiBio-Hard": {
+      "count": 9787,
+      "threshold": 0.5,
+      "accuracy": 0.7283130683559824,
+      "macro_f1": 0.7085260219404463,
+      "support_f1": 0.6325825618350145,
+      "support_recall": 0.6888353897080951,
+      "non_support_recall": 0.7486076732673267,
+      "false_support_rate": 0.25139232673267325
+    }
+  }
+}

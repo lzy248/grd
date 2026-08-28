@@ -1,0 +1,33 @@
+{
+  "format_version": 1,
+  "checkpoint_name": "grd-bge-large-paper",
+  "selected_step": 556848,
+  "selection": "original paper checkpoint distributed with the GRD repository",
+  "files": [
+    {
+      "path": "config.json",
+      "bytes": 510,
+      "sha256": "651d9d643ce99b9c6e90a03b2a0c17e7ce4b434a7cac89b86fd805172b41b773"
+    },
+    {
+      "path": "adapter/adapter_config.json",
+      "bytes": 827,
+      "sha256": "77e56f45729e1a7f591b128e0bb2e17bda71494e34f18fa4f0c05c36b02e8a62"
+    },
+    {
+      "path": "adapter/adapter_model.safetensors",
+      "bytes": 263256,
+      "sha256": "83f5b54cea4403767afb2566fc163972e4af972c702a19bba4bfbede10e4341e"
+    },
+    {
+      "path": "pma.pt",
+      "bytes": 16847858,
+      "sha256": "ae92e6b461272f856fd52f62a663008df8f9e747775554b666e5097caea406b3"
+    },
+    {
+      "path": "grd.pt",
+      "bytes": 9454018,
+      "sha256": "1c42d23f26421b9cd36352c3bc5bcd749302c9a9bba8100d1a17f2dc67fe73ea"
+    }
+  ]
+}

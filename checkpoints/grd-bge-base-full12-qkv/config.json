@@ -1,0 +1,31 @@
+{
+  "model_id": "BAAI/bge-base-en-v1.5",
+  "revision": null,
+  "hidden_size": 768,
+  "num_attention_heads": 8,
+  "num_slots": 8,
+  "grd_hidden_size": 512,
+  "dropout": 0.1,
+  "classifier_depth": 1,
+  "max_length": 512,
+  "threshold": 0.5,
+  "selected_step": 606632,
+  "training": {
+    "stages": 2,
+    "stage_2_epochs": 4,
+    "stage_2_lora_rank": 8,
+    "stage_2_lora_layers": 12,
+    "stage_2_lora_targets": [
+      "query",
+      "key",
+      "value"
+    ],
+    "sources": [
+      "wiki_en",
+      "fever_nli",
+      "snli",
+      "mnli",
+      "wanli"
+    ]
+  }
+}

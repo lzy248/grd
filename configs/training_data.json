@@ -1,0 +1,16 @@
+{
+  "task": "directional_binary_entailment",
+  "definition": "Y(evidence, claim) = 1 iff evidence entails claim",
+  "train": [
+    "wiki_en_sentence/preprocessed/train_data_pairs.json",
+    "nli_combined/fever_nli/train_pair.json",
+    "nli_combined/snli/train_pair.json",
+    "nli_combined/mnli/train_pair.json",
+    "nli_combined/wanli/train_pair.json"
+  ],
+  "validation": [
+    "wiki_en_sentence/preprocessed/val_data_pair.json",
+    "nli_combined/snli/val_pair.json",
+    "nli_combined/mnli/val_pair.json"
+  ]
+}

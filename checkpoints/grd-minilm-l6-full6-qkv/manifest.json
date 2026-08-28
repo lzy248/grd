@@ -1,0 +1,33 @@
+{
+  "format_version": 1,
+  "checkpoint_name": "grd-minilm-l6-full6-qkv",
+  "selected_step": 606632,
+  "selection": "final step after four Stage-2 epochs on the locked five-source corpus",
+  "files": [
+    {
+      "path": "config.json",
+      "bytes": 585,
+      "sha256": "fbc45d10b0eafaa660f62fe4e29c662d5c15a48aaac789fbef7113c6f273a4f2"
+    },
+    {
+      "path": "adapter/adapter_config.json",
+      "bytes": 880,
+      "sha256": "df533a4118e9d4f17ad88dc611184008cd894e651666178e448cdaef35da1e68"
+    },
+    {
+      "path": "adapter/adapter_model.safetensors",
+      "bytes": 447152,
+      "sha256": "51ddbac6e05fc5b7eee2a1f08a17b8188b7122e5300a4aa68a158bb3a15816db"
+    },
+    {
+      "path": "pma.pt",
+      "bytes": 2388978,
+      "sha256": "ad6a4617a8fceea12d1e109eb49f539719b8e408e4688cfd57b6e992c4b26f10"
+    },
+    {
+      "path": "grd.pt",
+      "bytes": 4211138,
+      "sha256": "1354e8591296446be5e4890a3e227e25282fd009bac1b82f0af2b04e6feefa37"
+    }
+  ]
+}
